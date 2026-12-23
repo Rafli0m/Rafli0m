@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://raflimaulana.tech/"><img src="assets/rafli-banner.webp" width="100%" alt="Rafli Maulana — Data Science &amp; Machine Learning · Buka portofolio" /></a>
   <br />
-  <img src="assets/stats.svg?v=0076c6832bb8" width="420" alt="Stars, forks, dan pengikut Rafli0m di GitHub" />
+  <img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/stats.svg?v=0076c6832bb8" width="420" alt="Stars, forks, dan pengikut Rafli0m di GitHub" />
 </p>
 
 <img align="left" src="assets/raven.webp" width="30%" alt="Gagak bertopi merah sedang mengetik di laptop" />
@@ -27,9 +27,9 @@ Di [Vector AI](https://github.com/Rafli0m/vector-AI), aku bekerja bersama tim un
 
 <h3 align="center"><img src="assets/activity.svg" width="218" alt="Kontribusi" /></h3>
 
-<img src="assets/contributions.svg?v=b7a1e147ed78" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
+<img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/contributions.svg?v=b7a1e147ed78" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
 
-<img src="assets/streak.svg?v=df7eb74750fe" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
+<img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/streak.svg?v=df7eb74750fe" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
 
 <p align="center">
   <a href="https://raflimaulana.tech/#focus"><img src="assets/stack.svg" width="248" alt="Teknologi yang kupakai — Python, scikit-learn, MySQL, Flask, JavaScript, TypeScript, React, Next.js, PHP, Laravel, Git, dan VS Code" /></a>&nbsp;&nbsp;
