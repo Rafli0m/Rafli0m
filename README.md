@@ -29,9 +29,11 @@ Di [Vector AI](https://github.com/Rafli0m/vector-AI), aku bekerja bersama tim un
 
 <img src="assets/contributions.svg" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
 
+<img src="assets/streak.svg" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
+
 <p align="center">
   <a href="https://raflimaulana.tech/#focus"><img src="assets/stack.svg" width="248" alt="Teknologi yang kupakai — Python, scikit-learn, MySQL, Flask, JavaScript, TypeScript, React, Next.js, PHP, Laravel, Git, dan VS Code" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/Rafli0m/student-assignment-grader"><img src="assets/featured.svg" width="419" alt="Proyek pilihan — Student Assignment Grader dengan Next.js, FastAPI, dan TF-IDF" /></a>
+  <a href="https://aldera.tech/"><img src="assets/featured.svg" width="419" alt="Proyek pilihan — Aldera Tech, platform studio digital dengan Next.js, TypeScript, dan PostgreSQL" /></a>
 </p>
 
 <p align="center">

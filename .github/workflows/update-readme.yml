@@ -15,7 +15,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Render GitHub counters and activity graph
+      - name: Render GitHub counters, activity graph and streaks
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/scripts/update-profile.mjs
@@ -29,7 +29,7 @@ jobs:
         run: |
           git config --global user.name "Rafli0m"
           git config --global user.email "raflimaulana13158@gmail.com"
-          git add README.md assets/stats.svg assets/contributions.svg
+          git add README.md assets/stats.svg assets/contributions.svg assets/streak.svg
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
