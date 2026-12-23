@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 141 42">
+  <title>INSTAGRAM</title>
+  <path fill="#09090b" d="M10 5h131l-8 37H2z"/>
+  <path fill="#cc1017" d="M8 1h131l-8 36H0z"/>
+  <g transform="translate(15 9)" fill="none" stroke="white" stroke-width="2"><rect x="1.5" y="1.5" width="17" height="17" rx="5"/><circle cx="10" cy="10" r="4"/><circle cx="15" cy="5" r=".4"/></g>
+  <text fill="white" x="41" textLength="80" lengthAdjust="spacingAndGlyphs" y="24" font-family="Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1">INSTAGRAM</text>
+</svg>

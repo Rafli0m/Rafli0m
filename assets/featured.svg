@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 419 236" font-family="Arial, sans-serif" fill="white">
+  <title>Proyek pilihan · Student Assignment Grader</title>
+  <defs>
+    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <circle cx="3.5" cy="3.5" r="1.4" fill="#08090b"/>
+    </pattern>
+  </defs>
+  <path fill="#09090b" stroke="#777" d="M1 6h415v224H1z"/>
+  <path fill="#f01713" d="M1 6h415v155l-42 6-6-3-42 9-54-5-24 7-103-1-77 8-67-6z"/>
+  <path fill="url(#dots)" d="m247 6 169 0v150l-52 10-122-14L363 40z"/>
+  <path fill="#08090b" d="M11 16h175l-14 23H5z"/>
+  <text x="26" y="32" font-size="12" font-weight="bold" letter-spacing="2">PROYEK PILIHAN</text>
+  <g transform="rotate(-4 120 102)" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="33" font-style="italic">
+    <text x="19" y="76" fill="#09090b">STUDENT</text>
+    <text x="18" y="111" fill="#09090b" textLength="232" lengthAdjust="spacingAndGlyphs">ASSIGNMENT</text>
+    <path fill="#09090b" d="M16 116h179l-13 39H9Z"/>
+    <text x="24" y="147">GRADER</text>
+  </g>
+  <g stroke="#08090b" stroke-width="5">
+    <path d="m253 58 74-21 25 92-74 20z"/>
+    <path d="m302 41 55 12 17 25-17 79-76-17z"/>
+    <path d="m357 53-4 21 21 4M309 79l31 7m-34 6 51 11m-54 2 51 11m-54 2 31 7" fill="none"/>
+    <circle cx="320" cy="109" r="28" fill="#f01713" stroke-width="7"/>
+    <path d="m341 129 35 34" stroke-width="15"/>
+  </g>
+  <path d="m305 109 9 10 19-22" fill="none" stroke="white" stroke-width="7"/>
+  <path d="m290 16-3 14 14 3-15 3-2 13-4-12-13-3 13-4zM389 84l3 13 12 2-12 4-3 13-3-13-12-4 12-2z"/>
+  <text x="24" y="208" font-weight="bold" font-size="16" letter-spacing="1">Next.js<tspan fill="#ff3028">   /   </tspan>FastAPI<tspan fill="#ff3028">   /   </tspan>TF-IDF</text>
+  <path d="m368 211 19-19h-17m17 0v17" stroke="white" stroke-width="4" fill="none"/>
+</svg>

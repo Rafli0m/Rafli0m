@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 36" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="white">
+  <title>STARS 1 · FORKS 1 · FOLLOWERS 4</title>
+  <g transform="translate(0 1)">
+    <path fill="#09090b" stroke="#52525b" d="M8 0H136l-8 34H0Z"/>
+    <path fill="#e41013" d="M8 0H98l-8 34H0Z"/>
+    <g transform="translate(14 8) scale(.88)" stroke="white" stroke-width="2" fill="none"><path d="m10 1 2.8 5.8 6.5.9-4.7 4.6 1.1 6.4-5.7-3-5.7 3 1.1-6.4L.7 7.7l6.5-.9Z"/></g>
+    <text x="38" y="22" textLength="42" lengthAdjust="spacingAndGlyphs">STARS</text>
+    <text x="113" y="22" text-anchor="middle" font-size="13">1</text>
+  </g>
+  <g transform="translate(139 1)">
+    <path fill="#09090b" stroke="#52525b" d="M8 0H136l-8 34H0Z"/>
+    <path fill="#e41013" d="M8 0H98l-8 34H0Z"/>
+    <g transform="translate(14 8) scale(.88)" stroke="white" stroke-width="2" fill="none"><circle cx="4" cy="4" r="2.5"/><circle cx="16" cy="4" r="2.5"/><circle cx="10" cy="16" r="2.5"/><path d="M4 7v2l6 2 6-2V7m-6 4v2"/></g>
+    <text x="38" y="22" textLength="42" lengthAdjust="spacingAndGlyphs">FORKS</text>
+    <text x="113" y="22" text-anchor="middle" font-size="13">1</text>
+  </g>
+  <g transform="translate(278 1)">
+    <path fill="#09090b" stroke="#52525b" d="M8 0H181l-8 34H0Z"/>
+    <path fill="#e41013" d="M8 0H143l-8 34H0Z"/>
+    <g transform="translate(14 8) scale(.88)" stroke="white" stroke-width="2" fill="none"><circle cx="7" cy="6" r="4"/><path d="M1 18v-2a6 5 0 0 1 12 0v2M14 3a4 4 0 0 1 0 7m1 2q4 1 4 6"/></g>
+    <text x="38" y="22" textLength="87" lengthAdjust="spacingAndGlyphs">FOLLOWERS</text>
+    <text x="158" y="22" text-anchor="middle" font-size="13">4</text>
+  </g>
+</svg>

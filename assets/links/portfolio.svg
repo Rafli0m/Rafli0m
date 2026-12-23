@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 42">
+  <title>PORTOFOLIO</title>
+  <path fill="#09090b" d="M10 5h156l-8 37H2z"/>
+  <path fill="#f4110f" d="M8 1h156l-8 36H0z"/>
+  <g transform="translate(15 9)" fill="none" stroke="white" stroke-width="2"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M2 10h16"/></g>
+  <text fill="white" x="41" textLength="90" lengthAdjust="spacingAndGlyphs" y="24" font-family="Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1">PORTOFOLIO</text>
+  <path d="M141 23l9-9h-8m8 0v8" fill="none" stroke="white" stroke-width="2.4"/>
+</svg>

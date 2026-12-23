@@ -1,4 +1,4 @@
-name: Update README Last Updated
+name: Update profile activity
 
 on:
   schedule:
@@ -15,19 +15,24 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      - name: Render GitHub counters and activity graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/scripts/update-profile.mjs
+
       - name: Update Timestamp in README
         run: |
-          NOW=$(TZ='Asia/Jakarta' date '+%A, %d %B %Y, %H:%M:%S WIB (UTC+7)')
-          sed -i -E "s|<sub> Last Updated: .*</sub>|<sub> Last Updated: ${NOW}</sub>|" README.md
+          NOW=$(TZ='Asia/Jakarta' date '+%d/%m/%Y · %H.%M WIB')
+          sed -i -E "s|<sub>Statistik diperbarui .*</sub>|<sub>Statistik diperbarui ${NOW}</sub>|" README.md
 
       - name: Commit and Push Changes
         run: |
           git config --global user.name "Rafli0m"
           git config --global user.email "raflimaulana13158@gmail.com"
-          git add README.md
+          git add README.md assets/stats.svg assets/contributions.svg
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: update Last Updated timestamp [skip ci]"
+            git commit -m "chore: refresh profile activity [skip ci]"
             git push origin main
           fi

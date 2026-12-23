@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 244" font-family="Arial, sans-serif" font-size="16" fill="#c7c9d0">
+  <title>103 kontribusi dari 24 Nov hingga 23 Des</title>
+  <style>
+    @media (max-width: 520px) {
+      text { font-size: 22px }
+      .total { font-size: 29px }
+    }
+  </style>
+  <defs>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#ff2116" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#ff2116" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <path fill="#0d1016" d="M0 0h780v244H0z"/>
+  <path fill="#fa1b15" d="M0 0h5v244H0zM757 0h7l-17 33h-7zM768 0h12v33h-29z"/>
+  <text class="total" x="28" y="38" font-size="23" font-weight="900" font-style="italic" fill="white">103 KONTRIBUSI</text>
+  <text x="729" y="37" font-weight="bold" letter-spacing="2" text-anchor="end">30 HARI TERAKHIR</text>
+  <path stroke="#373941" stroke-dasharray="4 4" d="M50 198h682"/>
+  <text x="36" y="203" text-anchor="end">0</text>
+  <path stroke="#373941" stroke-dasharray="4 4" d="M50 166h682"/>
+  <text x="36" y="171" text-anchor="end">4</text>
+  <path stroke="#373941" stroke-dasharray="4 4" d="M50 134h682"/>
+  <text x="36" y="139" text-anchor="end">8</text>
+  <path stroke="#373941" stroke-dasharray="4 4" d="M50 102h682"/>
+  <text x="36" y="107" text-anchor="end">12</text>
+  <path stroke="#373941" stroke-dasharray="4 4" d="M50 70h682"/>
+  <text x="36" y="75" text-anchor="end">16</text>
+  <text x="50" y="226" text-anchor="middle">24 Nov</text>
+  <text x="191" y="226" text-anchor="middle">30 Nov</text>
+  <text x="332" y="226" text-anchor="middle">6 Des</text>
+  <text x="473" y="226" text-anchor="middle">12 Des</text>
+  <text x="614" y="226" text-anchor="middle">18 Des</text>
+  <text x="732" y="226" text-anchor="middle">23 Des</text>
+  <polygon points="50,198 50,182 74,174 97,182 121,166 144,166 168,158 191,174 215,174 238,190 262,182 285,158 309,70 332,174 356,182 379,182 403,190 426,182 450,190 473,182 497,190 520,182 544,166 567,166 591,166 614,158 638,166 661,126 685,174 708,174 732,190 732,198" fill="url(#shade)"/>
+  <polyline points="50,182 74,174 97,182 121,166 144,166 168,158 191,174 215,174 238,190 262,182 285,158 309,70 332,174 356,182 379,182 403,190 426,182 450,190 473,182 497,190 520,182 544,166 567,166 591,166 614,158 638,166 661,126 685,174 708,174 732,190" fill="none" stroke="#ff322a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="50" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="74" cy="174" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="97" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="121" cy="166" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="144" cy="166" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="168" cy="158" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="191" cy="174" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="215" cy="174" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="238" cy="190" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="262" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="285" cy="158" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="309" cy="70" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="332" cy="174" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="356" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="379" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="403" cy="190" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="426" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="450" cy="190" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="473" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="497" cy="190" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="520" cy="182" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="544" cy="166" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="567" cy="166" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="591" cy="166" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="614" cy="158" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="638" cy="166" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="661" cy="126" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="685" cy="174" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="708" cy="174" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="732" cy="190" r="3" fill="white" stroke="#f32319"/>
+</svg>
