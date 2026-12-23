@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://raflimaulana.tech/"><img src="assets/rafli-banner.webp" width="100%" alt="Rafli Maulana — Data Science &amp; Machine Learning · Buka portofolio" /></a>
   <br />
-  <img src="assets/stats.svg" width="420" alt="Stars, forks, dan pengikut Rafli0m di GitHub" />
+  <img src="assets/stats.svg?v=0076c6832bb8" width="420" alt="Stars, forks, dan pengikut Rafli0m di GitHub" />
 </p>
 
 <img align="left" src="assets/raven.webp" width="30%" alt="Gagak bertopi merah sedang mengetik di laptop" />
@@ -27,13 +27,13 @@ Di [Vector AI](https://github.com/Rafli0m/vector-AI), aku bekerja bersama tim un
 
 <h3 align="center"><img src="assets/activity.svg" width="218" alt="Kontribusi" /></h3>
 
-<img src="assets/contributions.svg" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
+<img src="assets/contributions.svg?v=c68b92e89e71" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
 
-<img src="assets/streak.svg" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
+<img src="assets/streak.svg?v=e8c08f76f330" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
 
 <p align="center">
   <a href="https://raflimaulana.tech/#focus"><img src="assets/stack.svg" width="248" alt="Teknologi yang kupakai — Python, scikit-learn, MySQL, Flask, JavaScript, TypeScript, React, Next.js, PHP, Laravel, Git, dan VS Code" /></a>&nbsp;&nbsp;
-  <a href="https://aldera.tech/"><img src="assets/featured.svg" width="419" alt="Proyek pilihan — Aldera Tech, platform studio digital dengan Next.js, TypeScript, dan PostgreSQL" /></a>
+  <a href="https://aldera.tech/"><img src="assets/aldera-tech.svg" width="419" alt="Proyek pilihan — Aldera Tech, platform studio digital dengan Next.js, TypeScript, dan PostgreSQL" /></a>
 </p>
 
 <p align="center">

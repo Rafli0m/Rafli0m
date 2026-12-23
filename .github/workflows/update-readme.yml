@@ -20,10 +20,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node .github/scripts/update-profile.mjs
 
-      - name: Update Timestamp in README
+      - name: Update timestamp and refresh changed image URLs
         run: |
           NOW=$(TZ='Asia/Jakarta' date '+%d/%m/%Y · %H.%M WIB')
           sed -i -E "s|<sub>Statistik diperbarui .*</sub>|<sub>Statistik diperbarui ${NOW}</sub>|" README.md
+          # Avoid serving older cached charts beside the new timestamp.
+          for file in assets/{stats,contributions,streak}.svg; do
+            version=$(git hash-object "$file" | cut -c1-12)
+            sed -i -E "s@($file)(\?v=[0-9a-f]+)?@\1?v=$version@g" README.md
+          done
 
       - name: Commit and Push Changes
         run: |
