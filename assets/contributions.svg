@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 244" font-family="Arial, sans-serif" font-size="16" fill="#c7c9d0">
-  <title>111 kontribusi dari 25 Nov hingga 24 Des</title>
+  <title>112 kontribusi dari 25 Nov hingga 24 Des</title>
   <style>
     @media (max-width: 520px) {
       text { font-size: 22px }
@@ -14,7 +14,7 @@
   </defs>
   <path fill="#0d1016" d="M0 0h780v244H0z"/>
   <path fill="#fa1b15" d="M0 0h5v244H0zM757 0h7l-17 33h-7zM768 0h12v33h-29z"/>
-  <text class="total" x="28" y="38" font-size="23" font-weight="900" font-style="italic" fill="white">111 KONTRIBUSI</text>
+  <text class="total" x="28" y="38" font-size="23" font-weight="900" font-style="italic" fill="white">112 KONTRIBUSI</text>
   <text x="729" y="37" font-weight="bold" letter-spacing="2" text-anchor="end">30 HARI TERAKHIR</text>
   <path stroke="#373941" stroke-dasharray="4 4" d="M50 198h682"/>
   <text x="36" y="203" text-anchor="end">0</text>
@@ -32,8 +32,8 @@
   <text x="473" y="226" text-anchor="middle">13 Des</text>
   <text x="614" y="226" text-anchor="middle">19 Des</text>
   <text x="732" y="226" text-anchor="middle">24 Des</text>
-  <polygon points="50,198 50,174 74,182 97,158 121,174 144,158 168,174 191,174 215,190 238,182 262,142 285,86 309,174 332,182 356,182 379,190 403,182 426,190 450,182 473,190 497,182 520,166 544,166 567,166 591,158 614,166 638,126 661,174 685,174 708,110 732,198 732,198" fill="url(#shade)"/>
-  <polyline points="50,174 74,182 97,158 121,174 144,158 168,174 191,174 215,190 238,182 262,142 285,86 309,174 332,182 356,182 379,190 403,182 426,190 450,182 473,190 497,182 520,166 544,166 567,166 591,158 614,166 638,126 661,174 685,174 708,110 732,198" fill="none" stroke="#ff322a" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="50,198 50,174 74,182 97,158 121,174 144,158 168,174 191,174 215,190 238,182 262,142 285,86 309,174 332,182 356,182 379,190 403,182 426,190 450,182 473,190 497,182 520,166 544,166 567,166 591,158 614,166 638,126 661,174 685,174 708,110 732,190 732,198" fill="url(#shade)"/>
+  <polyline points="50,174 74,182 97,158 121,174 144,158 168,174 191,174 215,190 238,182 262,142 285,86 309,174 332,182 356,182 379,190 403,182 426,190 450,182 473,190 497,182 520,166 544,166 567,166 591,158 614,166 638,126 661,174 685,174 708,110 732,190" fill="none" stroke="#ff322a" stroke-width="3" stroke-linejoin="round"/>
   <circle cx="50" cy="174" r="3" fill="white" stroke="#f32319"/>
   <circle cx="74" cy="182" r="3" fill="white" stroke="#f32319"/>
   <circle cx="97" cy="158" r="3" fill="white" stroke="#f32319"/>
@@ -63,5 +63,5 @@
   <circle cx="661" cy="174" r="3" fill="white" stroke="#f32319"/>
   <circle cx="685" cy="174" r="3" fill="white" stroke="#f32319"/>
   <circle cx="708" cy="110" r="3" fill="white" stroke="#f32319"/>
-  <circle cx="732" cy="198" r="3" fill="white" stroke="#f32319"/>
+  <circle cx="732" cy="190" r="3" fill="white" stroke="#f32319"/>
 </svg>
