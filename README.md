@@ -27,9 +27,9 @@ Di [Vector AI](https://github.com/Rafli0m/vector-AI), aku bekerja bersama tim un
 
 <h3 align="center"><img src="assets/activity.svg" width="218" alt="Kontribusi" /></h3>
 
-<img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/contributions.svg?v=323f3e0d7698" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
+<img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/contributions.svg?v=25b42ca9d88a" width="100%" alt="Grafik kontribusi harian Rafli0m selama 30 hari terakhir" />
 
-<img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/streak.svg?v=62499312c971" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
+<img src="https://raw.githubusercontent.com/Rafli0m/Rafli0m/main/assets/streak.svg?v=0868f2585145" width="100%" alt="Total kontribusi GitHub, streak saat ini, dan streak terpanjang Rafli0m" />
 
 <p align="center">
   <a href="https://raflimaulana.tech/#focus"><img src="assets/stack.svg" width="248" alt="Teknologi yang kupakai — Python, scikit-learn, MySQL, Flask, JavaScript, TypeScript, React, Next.js, PHP, Laravel, Git, dan VS Code" /></a>&nbsp;&nbsp;
@@ -51,6 +51,6 @@ Di [Vector AI](https://github.com/Rafli0m/vector-AI), aku bekerja bersama tim un
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>Statistik diperbarui 26/12/2026 · 01.04 WIB</sub>
+  <sub>Statistik diperbarui 26/12/2026 · 06.37 WIB</sub>
 </p>
 <!-- LAST_UPDATED:END -->
