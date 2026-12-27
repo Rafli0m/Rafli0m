@@ -16,7 +16,7 @@ Di [Vector AI](https://github.com/Rafli0m/vector-AI), aku bekerja bersama tim un
 
 <p align="center">
   <a href="https://raflimaulana.tech/"><img src="assets/links/portfolio.svg" height="40" alt="Portofolio Rafli Maulana" /></a>
-  <a href="https://www.linkedin.com/in/rafli-maulana/"><img src="assets/links/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rafli-maulana-04a8b8274"><img src="assets/links/linkedin.svg" height="40" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/rflii_mlana/"><img src="assets/links/instagram.svg" height="40" alt="Instagram" /></a>
   <a href="mailto:raflimaulana13158@gmail.com"><img src="assets/links/email.svg" height="40" alt="Email Rafli" /></a>
 </p>
